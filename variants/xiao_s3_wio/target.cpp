@@ -42,9 +42,7 @@ bool radio_init() {
 #else
   return radio.std_init();
 #endif
-#if ENV_INCLUDE_GPS
-  Serial1.begin(9600, SERIAL_8N1, PIN_GPS_RX, PIN_GPS_TX);
-#endif
+
 }
 
 mesh::LocalIdentity radio_new_identity() {
